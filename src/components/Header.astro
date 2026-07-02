@@ -1,0 +1,24 @@
+---
+const links = [
+  { href: "/", label: "Início" },
+  { href: "/blog", label: "Escritos" },
+];
+const current = Astro.url.pathname;
+---
+<header class="border-b border-ink/10">
+  <nav class="mx-auto flex max-w-3xl items-center justify-between px-6 py-5">
+    <a href="/" class="font-display text-lg">Gustavo Tavares</a>
+    <div class="flex gap-6 text-sm">
+      {links.map(l => (
+        <a
+          href={l.href}
+          class={current === l.href
+            ? "font-medium text-ink"
+            : "text-mid transition hover:text-ink"}
+        >
+          {l.label}
+        </a>
+      ))}
+    </div>
+  </nav>
+</header>
