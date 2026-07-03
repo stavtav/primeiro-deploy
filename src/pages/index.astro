@@ -3,7 +3,72 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 <BaseLayout
   title="Gustavo Tavares — presença digital"
-  description="Posicionamento e presença digital para profissionais independentes."
+  description="Posicionamento e presença digital para profissionais independentes que são excelentes no que fazem — e invisíveis para quem precisa deles."
 >
-  <p class="p-6">Home em construção — Stage 3.</p>
-</BaseLayout>
+  <!-- Seção 1: Hero -->
+  <section class="mx-auto max-w-3xl px-6 pb-16 pt-20">
+    <h1 class="font-display text-4xl font-light leading-tight md:text-5xl">
+      Excelente no que faz.<br />
+      <span class="text-accent">Invisível</span> para quem precisa de você.
+    </h1>
+    <p class="mt-6 max-w-xl text-lg font-light leading-relaxed text-mid">
+      Eu trabalho com profissionais independentes que dominam o próprio ofício,
+      mas cuja presença ainda não conta essa história. Diagnóstico primeiro,
+      estratégia depois, presença por último — nessa ordem.
+    </p>
+    <a
+      href="/blog"
+      class="mt-8 inline-block rounded-md bg-ink px-6 py-3 text-sm text-paper transition hover:bg-mid"
+    >
+      Ler os escritos
+    </a>
+  </section>
+   <!-- Seção 2: Como eu trabalho -->
+  <section class="border-t border-ink/10">
+    <div class="mx-auto max-w-3xl px-6 py-16">
+      <h2 class="font-display text-2xl font-light">Como eu trabalho</h2>
+      <div class="mt-8 grid gap-8 md:grid-cols-3">
+        <div>
+          <h3 class="text-sm font-medium uppercase tracking-wide text-accent">
+            01 · Diagnóstico
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-mid">
+            Antes de qualquer coisa, entender o que impede o seu negócio de ser
+            encontrado e escolhido — em duas sessões, por escrito.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-sm font-medium uppercase tracking-wide text-accent">
+            02 · Estratégia
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-mid">
+            Posicionamento, audiência e oferta definidos num brief aprovado —
+            a licença para produzir qualquer coisa.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-sm font-medium uppercase tracking-wide text-accent">
+            03 · Presença
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-mid">
+            Só então a forma: identidade, site, canais — construídos sobre uma
+            base que não muda na semana seguinte.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Seção 3: Convite ao blog -->
+  <section class="border-t border-ink/10">
+    <div class="mx-auto max-w-3xl px-6 py-16">
+      <h2 class="font-display text-2xl font-light">Escritos</h2>
+      <p class="mt-4 max-w-xl leading-relaxed text-mid">
+        Diagnósticos públicos: por que negócios excelentes ficam invisíveis, e
+        o que muda isso. Sem teoria de design — os problemas como você os sente.
+      </p>
+      <a href="/blog" class="mt-6 inline-block text-sm text-accent hover:underline">
+        Ver todos os escritos →
+      </a>
+    </div>
+  </section>
+  </BaseLayout>
